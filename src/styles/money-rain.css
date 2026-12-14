@@ -1,0 +1,52 @@
+/* Phase 2 — Cinematic Money Rain Layer */
+.money-rain-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  perspective: 900px;
+}
+
+.hero-cinematic .hero-overlay {
+  position: relative;
+  z-index: 4;
+}
+
+.money-note {
+  position: absolute;
+  top: 0;
+  will-change: transform;
+  transform-style: preserve-3d;
+  pointer-events: none;
+  user-select: none;
+}
+
+.money-note-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 6px 12px rgba(18, 8, 2, 0.55)) saturate(1.05);
+  pointer-events: none;
+  user-select: none;
+}
+
+.money-note--background {
+  opacity: 0.38;
+  filter: blur(1.4px);
+}
+
+.money-note--middle {
+  opacity: 0.68;
+}
+
+.money-note--foreground {
+  opacity: 0.85;
+  filter: blur(0.7px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .money-rain-layer {
+    display: none;
+  }
+}

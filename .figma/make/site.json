@@ -1,0 +1,10 @@
+{
+  "description": "Explore PENTAFEST'26 — THE HEIST at KPR Institute of Engineering and Technology: five cinematic academic operations, event discovery, and registration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,391 @@
+/* Event Explorer — Scoped exclusively to .events-page */
+@keyframes explorerSmokeDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-18px, -8px, 0) scale(1.04);
+  }
+}
+
+@keyframes explorerShineSweep {
+  0% {
+    transform: translate3d(-130%, 0, 0);
+  }
+  100% {
+    transform: translate3d(260%, 0, 0);
+  }
+}
+
+@keyframes explorerNoteFloat {
+  0% {
+    transform: translate3d(0, -18px, 0) rotate(-12deg);
+    opacity: 0;
+  }
+  15%, 85% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(24px, 240px, 0) rotate(22deg);
+    opacity: 0;
+  }
+}
+
+.events-page {
+  background: radial-gradient(circle at 50% 0%, #240505 0%, #080505 55%, #060404 100%);
+  color: #f5f5f5;
+  min-height: 100svh;
+  padding-top: 76px;
+}
+
+.home-main #mission {
+  scroll-margin-top: 76px;
+}
+
+.home-main #mission .events-page {
+  padding-top: 0;
+}
+
+/* 1. Event Hero Banner */
+.events-page .explorer-hero {
+  position: relative;
+  min-height: 280px;
+  padding: 36px max(20px, 4vw) 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: end;
+  gap: 24px;
+  background: linear-gradient(135deg, #0b0404 0%, #2a0606 52%, #120404 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.events-page .explorer-hero-smoke {
+  position: absolute;
+  inset: -20px;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 55% 65% at 15% 85%, rgba(229, 9, 20, 0.24), transparent 70%),
+    radial-gradient(ellipse 50% 60% at 85% 30%, rgba(212, 175, 55, 0.16), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 92% 88%, rgba(229, 9, 20, 0.28), transparent 70%);
+  animation: explorerSmokeDrift 14s ease-in-out infinite;
+}
+
+.events-page .explorer-hero-notes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.events-page .explorer-hero-note {
+  position: absolute;
+  top: 0;
+  width: 46px;
+  height: auto;
+  opacity: 0;
+  animation: explorerNoteFloat 9s linear infinite;
+}
+
+.events-page .explorer-hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  padding-bottom: 36px;
+}
+
+.events-page .explorer-hero-title {
+  margin: 10px 0 12px;
+  font-size: clamp(2.4rem, 4.6vw, 3.9rem);
+  line-height: 0.94;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.events-page .explorer-hero-title span {
+  display: block;
+  color: #f5f5f5;
+}
+
+.events-page .explorer-hero-title strong {
+  display: block;
+  background: linear-gradient(180deg, #fff0ad 0%, #ffcb47 46%, #d4af37 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.events-page .explorer-hero-rule {
+  width: 110px;
+  height: 2px;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #e50914 0%, #d4af37 65%, transparent 100%);
+}
+
+.events-page .explorer-hero-copy p {
+  margin: 0;
+  color: rgba(245, 245, 245, 0.82);
+  font-size: 14px;
+  line-height: 1.55;
+  max-width: 540px;
+}
+
+.events-page .explorer-hero-visual {
+  position: relative;
+  z-index: 2;
+  height: 270px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.events-page .explorer-hero-performer {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom right;
+  display: block;
+  opacity: 1;
+  filter: none;
+}
+
+/* 2. Event Card Grid */
+.events-page .explorer-grid-wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px max(20px, 4vw) 56px;
+}
+
+.events-page .explorer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.events-page .explorer-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(165deg, #160606 0%, #080505 58%, #260606 100%);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+}
+
+.events-page .explorer-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 240, 173, 0.08) 50%,
+    transparent 100%
+  );
+  animation: explorerShineSweep 6.5s linear infinite;
+}
+
+.events-page .explorer-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.events-page .explorer-code {
+  color: #ffcb47;
+}
+
+.events-page .explorer-type {
+  color: rgba(245, 245, 245, 0.78);
+}
+
+.events-page .explorer-artwork {
+  position: relative;
+  margin: 0 14px;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: #100404;
+}
+
+.events-page .explorer-artwork img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 1;
+  filter: none;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.events-page .explorer-card:hover .explorer-artwork img {
+  transform: scale(1.04);
+}
+
+.events-page .explorer-card-body {
+  padding: 14px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.events-page .explorer-persona {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e50914;
+}
+
+.events-page .explorer-title {
+  margin: 4px 0 8px;
+  font-size: clamp(1.7rem, 2.4vw, 2.2rem);
+  line-height: 1;
+  background: linear-gradient(180deg, #fff0ad 0%, #ffcb47 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.events-page .explorer-briefing {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(245, 245, 245, 0.78);
+}
+
+.events-page .explorer-divider {
+  height: 1px;
+  margin: 0 0 12px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.65), rgba(212, 175, 55, 0.15));
+}
+
+.events-page .explorer-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.events-page .explorer-meta-grid span {
+  display: block;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  color: #d4af37;
+}
+
+.events-page .explorer-meta-grid strong {
+  display: block;
+  font-size: 12px;
+  color: #f5f5f5;
+  margin-top: 2px;
+}
+
+.events-page .explorer-card-actions {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.events-page .btn-view-event {
+  position: relative;
+  overflow: hidden;
+  min-height: 42px;
+  border-radius: 4px;
+  border: 1px solid #fff0ad;
+  background: linear-gradient(135deg, #d4af37 0%, #ffcb47 55%, #fff0ad 100%);
+  color: #080505;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.events-page .btn-view-event:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(255, 203, 71, 0.35);
+}
+
+.events-page .btn-register-event {
+  min-height: 42px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.72);
+  background: rgba(53, 8, 8, 0.85);
+  color: #f5f5f5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.events-page .btn-register-event:hover {
+  border-color: #fff0ad;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 1199px) {
+  .events-page .explorer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .events-page .event-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .events-page .toolbar-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .events-page .explorer-hero {
+    grid-template-columns: 1fr;
+    padding: 24px 16px;
+  }
+
+  .events-page .explorer-hero-visual {
+    display: none;
+  }
+
+  .events-page .explorer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .events-page .explorer-hero-smoke,
+  .events-page .explorer-hero-note,
+  .events-page .filter-pill.is-active::after,
+  .events-page .explorer-card::before {
+    animation: none;
+  }
+}

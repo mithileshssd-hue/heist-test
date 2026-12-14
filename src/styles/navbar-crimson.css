@@ -1,0 +1,142 @@
+/* Navbar — Premium Crimson Shining Effect */
+@keyframes navCrimsonShine {
+  0% {
+    transform: translate3d(-120%, 0, 0);
+  }
+  100% {
+    transform: translate3d(260%, 0, 0);
+  }
+}
+
+.nav-header,
+.nav-header.is-scrolled {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: linear-gradient(180deg, #140606 0%, #280404 52%, #450505 100%) !important;
+  border-bottom: 1.5px solid #e50914;
+  box-shadow:
+    0 2px 18px rgba(229, 9, 20, 0.35),
+    inset 0 -1px 0 rgba(255, 60, 20, 0.45);
+}
+
+.nav-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 42%;
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(229, 9, 20, 0.22) 24%,
+    rgba(255, 115, 0, 0.32) 44%,
+    rgba(255, 240, 185, 0.42) 50%,
+    rgba(255, 115, 0, 0.32) 56%,
+    rgba(229, 9, 20, 0.22) 76%,
+    transparent 100%
+  );
+  animation: navCrimsonShine 4s linear infinite;
+}
+
+.nav-header .nav {
+  position: relative;
+  z-index: 1;
+}
+
+/* Logo & Typography */
+.nav-header .brand-text strong {
+  color: #f5f5f5;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.18);
+}
+
+.nav-header .brand-text small {
+  color: #e50914;
+}
+
+/* Navigation Links & Active State */
+.nav-header .nav-links > button {
+  color: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  transition:
+    color 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.nav-header .nav-links > button:hover {
+  color: #ffffff;
+  background: rgba(128, 0, 0, 0.22);
+  border-color: rgba(229, 9, 20, 0.45);
+}
+
+.nav-header .nav-links > button.active {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  background: rgba(128, 0, 0, 0.38);
+  border-color: #e50914;
+  box-shadow:
+    0 0 14px rgba(229, 9, 20, 0.45),
+    inset 0 0 10px rgba(255, 36, 0, 0.22);
+}
+
+/* Sound & Replay Intro */
+.nav-header .nav-sound-btn,
+.nav-header .nav-replay-btn {
+  color: #ff2400 !important;
+  text-shadow: 0 0 10px rgba(255, 36, 0, 0.42);
+}
+
+.nav-header .nav-sound-btn:hover,
+.nav-header .nav-replay-btn:hover {
+  color: #ffffff !important;
+  background: rgba(128, 0, 0, 0.28);
+  border-color: rgba(255, 36, 0, 0.5);
+}
+
+/* Portal Button */
+.nav-header .nav-portal-btn {
+  background: rgba(16, 3, 3, 0.65);
+  border: 1px solid rgba(245, 245, 245, 0.58);
+  color: #f5f5f5;
+}
+
+.nav-header .nav-portal-btn:hover {
+  background: rgba(245, 245, 245, 0.12);
+  border-color: #ffffff;
+}
+
+/* Register Now Button */
+.nav-header .nav-actions .btn:not(.nav-portal-btn) {
+  background: linear-gradient(135deg, #800000 0%, #e50914 55%, #ff2400 100%);
+  background-size: 180% 100%;
+  color: #ffffff;
+  font-weight: 700;
+  border: 1px solid rgba(255, 36, 0, 0.65);
+  box-shadow: 0 0 16px rgba(229, 9, 20, 0.42);
+  transition:
+    background-position 0.35s ease,
+    box-shadow 0.25s ease,
+    transform 0.2s ease;
+}
+
+.nav-header .nav-actions .btn:not(.nav-portal-btn):hover {
+  background-position: 100% 0;
+  box-shadow: 0 0 22px rgba(255, 36, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-header::before {
+    animation: none;
+  }
+}

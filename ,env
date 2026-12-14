@@ -1,0 +1,17 @@
+# Cloudflare R2
+R2_ACCOUNT_ID=d8c2e12f643b80763d846b606264cf87
+R2_ACCESS_KEY_ID=f8ca73f30e1912887847436e4d73f40e
+R2_SECRET_ACCESS_KEY=430985876f93f4d6c3d827c22f0874de9cd211954e9c75c857c41f3d47d3df0a
+R2_BUCKET_NAME=pentafest-images
+R2_ENDPOINT=https://d8c2e12f643b80763d846b606264cf87.r2.cloudflarestorage.com
+
+# Supabase Configuration
+VITE_SUPABASE_URL=https://winyqetqzwxnxdxxgyrn.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_B9G0YIOT9Goa3cN27dQuVA_jtojLsep
+
+# Supabase Backend
+SUPABASE_URL=https://winyqetqzwxnxdxxgyrn.supabase.co
+SUPABASE_SECRET_KEY=sb_secret_tMFsYwQj9V84CsQwkjlhgQ_24lJ7V_n
+
+VITE_TURNSTILE_SITE_KEY=0x4AAAAAAGtN7oCnxNx5Mh-c
+TURNSTILE_SECRET_KEY=0x4AAAAAAGtN7kIydFW8rhwx4QdA-sHHJe0

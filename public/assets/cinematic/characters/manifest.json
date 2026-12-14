@@ -1,0 +1,67 @@
+{
+  "status": "pending-approved-ai-character-references",
+  "characters": {
+    "professor": {
+      "slot": "Professor — PapersPark",
+      "portrait": "/assets/cinematic/characters/professor/portrait.webp",
+      "fullBody": "/assets/cinematic/characters/professor/full-body.webp",
+      "walkWebm": "/assets/cinematic/characters/professor/walk.webm",
+      "walkMp4": "/assets/cinematic/characters/professor/walk.mp4",
+      "idleWebm": "/assets/cinematic/characters/professor/idle.webm",
+      "idleMp4": "/assets/cinematic/characters/professor/idle.mp4",
+      "academicWebm": "/assets/cinematic/characters/professor/academic.webm",
+      "academicMp4": "/assets/cinematic/characters/professor/academic.mp4",
+      "poster": "/assets/cinematic/characters/professor/poster.webp"
+    },
+    "tokyo": {
+      "slot": "Tokyo — Pixel Perfect",
+      "portrait": "/assets/cinematic/characters/tokyo/portrait.webp",
+      "fullBody": "/assets/cinematic/characters/tokyo/full-body.webp",
+      "walkWebm": "/assets/cinematic/characters/tokyo/walk.webm",
+      "walkMp4": "/assets/cinematic/characters/tokyo/walk.mp4",
+      "idleWebm": "/assets/cinematic/characters/tokyo/idle.webm",
+      "idleMp4": "/assets/cinematic/characters/tokyo/idle.mp4",
+      "academicWebm": "/assets/cinematic/characters/tokyo/academic.webm",
+      "academicMp4": "/assets/cinematic/characters/tokyo/academic.mp4",
+      "poster": "/assets/cinematic/characters/tokyo/poster.webp"
+    },
+    "berlin": {
+      "slot": "Berlin — Tech Titans",
+      "portrait": "/assets/cinematic/characters/berlin/portrait.webp",
+      "fullBody": "/assets/cinematic/characters/berlin/full-body.webp",
+      "walkWebm": "/assets/cinematic/characters/berlin/walk.webm",
+      "walkMp4": "/assets/cinematic/characters/berlin/walk.mp4",
+      "idleWebm": "/assets/cinematic/characters/berlin/idle.webm",
+      "idleMp4": "/assets/cinematic/characters/berlin/idle.mp4",
+      "academicWebm": "/assets/cinematic/characters/berlin/academic.webm",
+      "academicMp4": "/assets/cinematic/characters/berlin/academic.mp4",
+      "poster": "/assets/cinematic/characters/berlin/poster.webp"
+    },
+    "rio": {
+      "slot": "Rio — InnovateX",
+      "portrait": "/assets/cinematic/characters/rio/portrait.webp",
+      "fullBody": "/assets/cinematic/characters/rio/full-body.webp",
+      "walkWebm": "/assets/cinematic/characters/rio/walk.webm",
+      "walkMp4": "/assets/cinematic/characters/rio/walk.mp4",
+      "idleWebm": "/assets/cinematic/characters/rio/idle.webm",
+      "idleMp4": "/assets/cinematic/characters/rio/idle.mp4",
+      "academicWebm": "/assets/cinematic/characters/rio/academic.webm",
+      "academicMp4": "/assets/cinematic/characters/rio/academic.mp4",
+      "poster": "/assets/cinematic/characters/rio/poster.webp"
+    },
+    "nairobi": {
+      "slot": "Nairobi — TreasureByte",
+      "portrait": "/assets/cinematic/characters/nairobi/portrait.webp",
+      "fullBody": "/assets/cinematic/characters/nairobi/full-body.webp",
+      "walkWebm": "/assets/cinematic/characters/nairobi/walk.webm",
+      "walkMp4": "/assets/cinematic/characters/nairobi/walk.mp4",
+      "idleWebm": "/assets/cinematic/characters/nairobi/idle.webm",
+      "idleMp4": "/assets/cinematic/characters/nairobi/idle.mp4",
+      "academicWebm": "/assets/cinematic/characters/nairobi/academic.webm",
+      "academicMp4": "/assets/cinematic/characters/nairobi/academic.mp4",
+      "poster": "/assets/cinematic/characters/nairobi/poster.webp"
+    }
+  },
+  "licenseStatus": "pending",
+  "note": "Drop-in slots only. Do not activate until written performer/asset authorization is documented."
+}

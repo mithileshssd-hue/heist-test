@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "status": "authorized-source-assets-pending",
+  "characters": ["professor", "tokyo", "berlin", "rio", "nairobi"],
+  "permissions": {
+    "professor": {
+      "permissionStatus": "pending",
+      "approvedPurposes": [],
+      "licenseRef": null,
+      "source": "pending-authorized-acquisition",
+      "notes": "Requires written Netflix/Vancouver Media clearance or KPRIET-cleared studio shoot."
+    },
+    "tokyo": {
+      "permissionStatus": "pending",
+      "approvedPurposes": [],
+      "licenseRef": null,
+      "source": "pending-authorized-acquisition",
+      "notes": "Requires written promotional permission before activation."
+    },
+    "berlin": {
+      "permissionStatus": "pending",
+      "approvedPurposes": [],
+      "licenseRef": null,
+      "source": "pending-authorized-acquisition",
+      "notes": "Requires written promotional permission before activation."
+    },
+    "rio": {
+      "permissionStatus": "pending",
+      "approvedPurposes": [],
+      "licenseRef": null,
+      "source": "pending-authorized-acquisition",
+      "notes": "Requires written promotional permission before activation."
+    },
+    "nairobi": {
+      "permissionStatus": "pending",
+      "approvedPurposes": [],
+      "licenseRef": null,
+      "source": "pending-authorized-acquisition",
+      "notes": "Requires written promotional permission before activation."
+    }
+  },
+  "requiredFoldersPerCharacter": {
+    "portraits": "1600x2000 PNG master; AVIF/WebP delivery derivatives",
+    "full-body": "2400x3200 transparent PNG master; AVIF/WebP delivery derivatives",
+    "cutouts": "2400x3200 transparent PNG or WebP, clean alpha and complete limbs",
+    "expressions": "1600x2000 transparent PNG, neutral/focused/confident",
+    "models": "Optional rigged GLB 2.0, meters, Y-up, baked PBR textures, named humanoid skeleton",
+    "motion/walk": "1920x1080 or 3840x2160 25fps ProRes 4444/WebM alpha + H.264 MP4, 5-7 seconds (_mobile 1280x720)",
+    "motion/idle": "1080x1080 or 2160x2160 25fps ProRes 4444/WebM alpha + H.264 MP4, 4-6 second loop",
+    "motion/breathing": "1080x1080 or 2160x2160 25fps WebM alpha + H.264 MP4, subtle breathing and natural head motion",
+    "motion/academic": "1920x1080 or 3840x2160 25fps ProRes 4444/WebM alpha + H.264 MP4, start/action/resolve"
+  },
+  "priority": {
+    "essential": ["portraits", "full-body", "cutouts", "motion/walk", "motion/idle", "motion/breathing", "motion/academic"],
+    "optional": ["models"]
+  },
+  "naming": "{character}_{purpose}_{pose-or-state}_{view}_{version}.{ext}",
+  "mobileNaming": "{character}_{purpose}_{pose-or-state}_{view}_{version}_mobile.{ext}",
+  "note": "No original character file has been supplied. The UI continues to render labeled placeholders."
+}

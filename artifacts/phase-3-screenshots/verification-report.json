@@ -1,0 +1,83 @@
+{
+  "verifiedAt": "2026-12-09T13:39:49.111Z",
+  "viewports": {
+    "1440x900": {
+      "domContentLoadedMs": 18,
+      "loadEventEndMs": 19,
+      "resourceCount": 13,
+      "transferKb": 119,
+      "fps": 60,
+      "horizontalOverflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "brokenImages": []
+    },
+    "1920x1080": {
+      "domContentLoadedMs": 232,
+      "loadEventEndMs": 234,
+      "resourceCount": 11,
+      "transferKb": 454,
+      "fps": 61,
+      "horizontalOverflow": false,
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "brokenImages": []
+    },
+    "768x1024": {
+      "domContentLoadedMs": 217,
+      "loadEventEndMs": 221,
+      "resourceCount": 11,
+      "transferKb": 454,
+      "fps": 60,
+      "horizontalOverflow": false,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "brokenImages": []
+    },
+    "390x844": {
+      "domContentLoadedMs": 15,
+      "loadEventEndMs": 17,
+      "resourceCount": 13,
+      "transferKb": 121,
+      "fps": 61,
+      "horizontalOverflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "brokenImages": []
+    }
+  },
+  "introState": {
+    "entranceMode": "video-fallback",
+    "soundBtnVisible": true,
+    "skipBtnVisible": true,
+    "videoFound": true,
+    "videoReadyState": 4
+  },
+  "soundPressedAfterClick": "true",
+  "reducedIntroState": "reduced-motion",
+  "planningState": {
+    "ready": "true",
+    "cardCount": 5,
+    "threadCount": 9,
+    "headline": "THE PLAN IS READY"
+  },
+  "homeState": {
+    "heroTitle": "PENTAFEST'26",
+    "heroTheme": "THE HEIST",
+    "showcaseImagesLoaded": 5,
+    "countdownText": "DATE TBA",
+    "protocolCards": 4
+  },
+  "eventDetailTitle": "PapersPark",
+  "chapterState": {
+    "assetState": "pending",
+    "poseStates": 3
+  },
+  "registrationGuards": {
+    "summaryTotalTba": "TBA",
+    "proceedDisabledWhenTba": true
+  },
+  "passBanner": "DEMO — NOT VALID FOR ENTRY",
+  "consoleErrors": [],
+  "pageErrors": []
+}

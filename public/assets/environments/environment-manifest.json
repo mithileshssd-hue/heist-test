@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "status": "approved-kpriet-photography-pending",
+  "environments": {
+    "campus": {
+      "wide": "/assets/environments/kpriet-campus-wide-4k.avif",
+      "midground": "/assets/environments/kpriet-campus-mid-4k.webp",
+      "foreground": "/assets/environments/kpriet-campus-foreground-4k.webp",
+      "contactShadow": "/assets/environments/kpriet-campus-contact-shadow.png",
+      "mobile": "/assets/environments/kpriet-campus-mobile-2k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    },
+    "paper-presentation": {
+      "wide": "/assets/environments/paper-presentation-room-4k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    },
+    "coding-lab": {
+      "wide": "/assets/environments/coding-lab-4k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    },
+    "technical-quiz": {
+      "wide": "/assets/environments/technical-quiz-hall-4k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    },
+    "hackathon": {
+      "wide": "/assets/environments/hackathon-lab-4k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    },
+    "project-expo": {
+      "wide": "/assets/environments/project-expo-floor-4k.avif",
+      "permissionStatus": "pending",
+      "isActualKprietPhoto": false
+    }
+  },
+  "note": "No approved KPRIET photography is currently supplied. Atmospheric placeholder src/assets/cinematic-campus.png is used for previs only."
+}

@@ -1,0 +1,335 @@
+/* About Section — Scoped exclusively to #about.about-gold-section */
+@keyframes aboutGoldBorderFlow {
+  0% {
+    background-position: -120% 0;
+  }
+  100% {
+    background-position: 220% 0;
+  }
+}
+
+@keyframes aboutGoldSpinCW {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes aboutGoldSpinCCW {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+#about.about-gold-section {
+  position: relative;
+  width: 100%;
+  min-height: calc(100dvh - 76px);
+  display: flex;
+  align-items: center;
+  scroll-margin-top: 76px;
+  background: #030303;
+  color: #f5f5f5;
+  overflow: hidden;
+  padding: 56px 0;
+}
+
+.about-gold-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 22% 50%, rgba(212, 175, 55, 0.12), transparent 46%),
+    radial-gradient(circle at 75% 45%, rgba(166, 106, 0, 0.08), transparent 52%);
+}
+
+/* Full-width golden shining top & bottom borders */
+.about-gold-border {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  pointer-events: none;
+  background-color: #a66a00;
+  background-image: linear-gradient(
+    90deg,
+    #a66a00 0%,
+    #d4af37 22%,
+    #fff1b8 32%,
+    #ffc107 42%,
+    #a66a00 58%,
+    #d4af37 76%,
+    #fff1b8 84%,
+    #a66a00 100%
+  );
+  background-size: 220% 100%;
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.45);
+  animation: aboutGoldBorderFlow 6s linear infinite;
+}
+
+.about-gold-border--top {
+  top: 0;
+}
+
+.about-gold-border--bottom {
+  bottom: 0;
+  animation-direction: reverse;
+}
+
+.about-gold-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 max(24px, 4vw);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6%;
+}
+
+/* Left Artwork Column (~38%) */
+.about-gold-artwork-col {
+  flex: 0 0 38%;
+  max-width: 440px;
+}
+
+.about-gold-frame {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  border: 1.5px solid #d4af37;
+  background: radial-gradient(circle at 50% 50%, #140d02 0%, #030303 78%);
+  box-shadow:
+    0 0 26px rgba(212, 175, 55, 0.22),
+    inset 0 0 24px rgba(166, 106, 0, 0.2);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.about-gold-frame-diagonals {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent 0px,
+    transparent 28px,
+    rgba(212, 175, 55, 0.45) 29px,
+    transparent 30px
+  );
+}
+
+.about-gold-ring {
+  position: absolute;
+  inset: 4%;
+  width: 92%;
+  height: 92%;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.45));
+}
+
+.about-gold-ring--outer {
+  animation: aboutGoldSpinCW 28s linear infinite;
+}
+
+.about-gold-ring--inner {
+  animation: aboutGoldSpinCCW 20s linear infinite;
+}
+
+.about-gold-mask-wrap {
+  position: relative;
+  z-index: 2;
+  width: 64%;
+  height: 64%;
+  border-radius: 50%;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.about-gold-mask-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;
+  filter: none;
+  display: block;
+}
+
+/* Right Content Column (~56%) */
+.about-gold-content-col {
+  flex: 0 0 56%;
+}
+
+.about-gold-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #f5f5f5;
+  margin-bottom: 14px;
+}
+
+.about-gold-eyebrow-line {
+  width: 28px;
+  height: 2px;
+  background: linear-gradient(90deg, #a66a00, #fff1b8, #d4af37);
+}
+
+.about-gold-heading {
+  margin: 0 0 18px;
+  font-size: clamp(2.5rem, 4.8vw, 4.4rem);
+  line-height: 0.94;
+  letter-spacing: 0.03em;
+}
+
+.about-gold-heading-white {
+  display: block;
+  color: #f5f5f5;
+}
+
+.about-gold-heading-gold {
+  display: block;
+  background: linear-gradient(180deg, #fff1b8 0%, #ffc107 48%, #d4af37 80%, #a66a00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-gold-desc {
+  margin: 0 0 28px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(245, 245, 245, 0.86);
+  max-width: 640px;
+}
+
+.about-gold-divider {
+  height: 1.5px;
+  width: 100%;
+  margin-bottom: 26px;
+  background-color: #a66a00;
+  background-image: linear-gradient(
+    90deg,
+    #a66a00 0%,
+    #d4af37 30%,
+    #fff1b8 48%,
+    #ffc107 58%,
+    #a66a00 100%
+  );
+  background-size: 220% 100%;
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.35);
+  animation: aboutGoldBorderFlow 4.5s linear infinite;
+}
+
+.about-gold-stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.about-gold-stat {
+  flex: 1;
+}
+
+.about-gold-stat-num {
+  display: block;
+  font-size: clamp(2.4rem, 3.6vw, 3.3rem);
+  line-height: 1;
+  background: linear-gradient(180deg, #fff1b8 0%, #ffc107 52%, #a66a00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-gold-stat-label {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f5f5f5;
+  text-transform: uppercase;
+}
+
+.about-gold-stat-sep {
+  width: 1px;
+  height: 46px;
+  background: linear-gradient(180deg, transparent, #d4af37, transparent);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-gold-inner {
+    flex-direction: column;
+    gap: 36px;
+    text-align: center;
+  }
+
+  .about-gold-artwork-col {
+    flex: none;
+    width: min(340px, 86vw);
+  }
+
+  .about-gold-content-col {
+    flex: none;
+    width: 100%;
+  }
+
+  .about-gold-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  #about.about-gold-section {
+    padding: 52px 0;
+  }
+
+  .about-gold-stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .about-gold-stat-sep {
+    width: 60px;
+    height: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-gold-border,
+  .about-gold-ring--outer,
+  .about-gold-ring--inner,
+  .about-gold-divider {
+    animation: none;
+  }
+}
+
+/* Independent Full-Screen About Page */
+.about-page-main {
+  padding-top: 76px;
+  background: #030303;
+}
+
+.about-page-main #about.about-gold-section {
+  min-height: calc(100dvh - 76px);
+  display: flex;
+  align-items: center;
+  padding: 36px 0;
+}
+
+.about-page-main .about-gold-artwork-col {
+  max-width: 480px;
+}

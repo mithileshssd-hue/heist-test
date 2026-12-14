@@ -1,0 +1,430 @@
+/* Phase 1 — Cinematic Gold, Crimson & Obsidian Introduction */
+.cine-intro-root {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: #080808;
+  color: #f5f5f5;
+  overflow: hidden;
+  user-select: none;
+}
+
+.cine-film-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+.cine-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 45%, transparent 38%, rgba(8, 8, 8, 0.86) 100%);
+}
+
+/* HUD Top & Bottom */
+.cine-hud-top {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  right: 24px;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cine-hud-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  background: rgba(8, 8, 8, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #f5f5f5;
+}
+
+.cine-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e50914;
+  box-shadow: 0 0 8px rgba(229, 9, 20, 0.8);
+}
+
+.cine-hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cine-hud-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid rgba(245, 245, 245, 0.28);
+  background: rgba(8, 8, 8, 0.78);
+  color: #f5f5f5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.cine-hud-btn:hover {
+  border-color: #d4af37;
+  background: rgba(212, 175, 55, 0.14);
+}
+
+.cine-skip-btn {
+  border-color: rgba(229, 9, 20, 0.55);
+}
+
+.cine-hud-bottom {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 20px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.cine-progress-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(245, 245, 245, 0.14);
+  overflow: hidden;
+}
+
+.cine-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #800000, #e50914 60%, #d4af37);
+  transition: width 0.15s linear;
+}
+
+/* Shared Scene Layer */
+.cine-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.cine-gold-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #d4af37;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.cine-headline {
+  margin: 0;
+  font-size: clamp(44px, 7.2vw, 96px);
+  line-height: 0.92;
+  color: #f5f5f5;
+}
+
+/* Scene 01 — Campus Establishing */
+.cine-campus-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.08) saturate(0.88) brightness(0.76);
+}
+
+.cine-s1-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 8, 8, 0.52) 0%, rgba(8, 8, 8, 0.18) 45%, rgba(8, 8, 8, 0.92) 100%),
+    radial-gradient(circle at 72% 28%, rgba(200, 117, 40, 0.22), transparent 54%);
+}
+
+.cine-s1-copy {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 0 24px;
+  margin-top: 22vh;
+}
+
+.cine-s1-copy p {
+  margin: 12px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: #d0d0d0;
+  text-transform: uppercase;
+}
+
+/* Scene 02 — Layered Five-Performer Composition */
+.cine-scene-2 {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(200, 117, 40, 0.22), rgba(128, 0, 0, 0.18) 42%, #080808 82%);
+}
+
+.cine-crew-stage {
+  position: relative;
+  width: min(1160px, 94vw);
+  height: min(640px, 72vh);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.cine-crew-member {
+  position: absolute;
+  bottom: 0;
+  object-fit: cover;
+  object-position: top center;
+  mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+  filter: contrast(1.06) saturate(0.94);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
+}
+
+.cine-layer-fg.pos-center {
+  z-index: 4;
+  width: clamp(230px, 28vw, 350px);
+  height: 92%;
+  border-top: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.cine-layer-mid {
+  z-index: 3;
+  width: clamp(190px, 22vw, 280px);
+  height: 82%;
+}
+
+.cine-layer-mid.pos-mid-left {
+  left: 16%;
+}
+
+.cine-layer-mid.pos-mid-right {
+  right: 16%;
+}
+
+.cine-layer-bg {
+  z-index: 2;
+  width: clamp(160px, 19vw, 240px);
+  height: 74%;
+  filter: brightness(0.84) contrast(1.04);
+}
+
+.cine-layer-bg.pos-far-left {
+  left: 3%;
+}
+
+.cine-layer-bg.pos-far-right {
+  right: 3%;
+}
+
+.cine-s2-copy {
+  position: absolute;
+  bottom: 58px;
+  left: 0;
+  right: 0;
+  z-index: 6;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Scene 03 — Individual Character Spotlight */
+.cine-scene-3 {
+  background: radial-gradient(circle at 30% 50%, rgba(128, 0, 0, 0.28), #080808 72%);
+  padding: 80px 32px;
+}
+
+.cine-spotlight-grid {
+  width: min(1040px, 100%);
+  display: grid;
+  grid-template-columns: minmax(240px, 380px) 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.cine-spotlight-portrait {
+  aspect-ratio: 3 / 4;
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  background: #101012;
+  overflow: hidden;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.85);
+}
+
+.cine-spotlight-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.cine-spotlight-name {
+  margin: 0;
+  font-size: clamp(56px, 8vw, 112px);
+  line-height: 0.88;
+  color: #f5f5f5;
+}
+
+.cine-spotlight-event {
+  margin: 14px 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #e50914;
+}
+
+.cine-spotlight-line {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #d4d4d8;
+}
+
+/* Scene 04 — PENTAFEST'26 / THE HEIST Reveal */
+.cine-scene-4 {
+  background: radial-gradient(circle at 50% 45%, #e50914 0%, #800000 45%, #080808 92%);
+}
+
+.cine-s4-center {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.cine-s4-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  color: #d4af37;
+  margin-bottom: 14px;
+}
+
+.cine-s4-title {
+  margin: 0;
+  font-size: clamp(68px, 14vw, 180px);
+  line-height: 0.84;
+  color: #f5f5f5;
+  text-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+
+.cine-s4-rule {
+  width: min(260px, 50vw);
+  height: 2px;
+  margin: 18px auto 14px;
+  background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
+
+.cine-s4-sub {
+  margin: 0;
+  font-size: clamp(28px, 4.5vw, 54px);
+  letter-spacing: 0.24em;
+  color: #d4af37;
+}
+
+/* Scene 05 — HEIST PLAN LOADING */
+.cine-scene-5 {
+  background: #080808;
+}
+
+.cine-s5-center {
+  width: min(640px, 90vw);
+  text-align: center;
+}
+
+.cine-s5-title {
+  margin: 0 0 22px;
+  font-size: clamp(40px, 6.5vw, 76px);
+  line-height: 0.92;
+  color: #f5f5f5;
+}
+
+.cine-load-track {
+  width: 100%;
+  height: 3px;
+  background: rgba(245, 245, 245, 0.14);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.cine-load-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, #e50914, #d4af37);
+}
+
+.cine-s5-sub {
+  margin: 0;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: #a1a1aa;
+}
+
+/* Mobile Composition */
+@media (max-width: 768px) {
+  .cine-hud-top {
+    top: 14px;
+    left: 14px;
+    right: 14px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cine-hud-badge {
+    justify-content: center;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+  }
+  .cine-hud-actions {
+    justify-content: space-between;
+  }
+  .cine-crew-stage {
+    height: 62vh;
+  }
+  .cine-layer-bg.pos-far-left {
+    left: -4%;
+  }
+  .cine-layer-bg.pos-far-right {
+    right: -4%;
+  }
+  .cine-layer-mid.pos-mid-left {
+    left: 10%;
+  }
+  .cine-layer-mid.pos-mid-right {
+    right: 10%;
+  }
+  .cine-spotlight-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+  .cine-spotlight-portrait {
+    width: min(260px, 70vw);
+    margin: 0 auto;
+  }
+}

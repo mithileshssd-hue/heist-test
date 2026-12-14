@@ -1,0 +1,103 @@
+/* ========================================
+   PREMIUM GOLDEN SCANNER EDGE ANIMATION
+======================================== */
+
+.golden-edge-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 7px;
+
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 3;
+
+    background: linear-gradient(
+        90deg,
+        rgba(212, 175, 55, 0.06),
+        rgba(212, 175, 55, 0.22),
+        rgba(212, 175, 55, 0.06)
+    );
+
+    border: 1px solid rgba(212, 175, 55, 0.20);
+    box-shadow: none;
+}
+
+/* Left-side scanner */
+
+.golden-edge-left {
+    left: 0;
+}
+
+/* Right-side scanner */
+
+.golden-edge-right {
+    right: 0;
+}
+
+/* Moving metallic golden highlights */
+
+.golden-edge-line::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: repeating-linear-gradient(
+        180deg,
+        transparent 0px,
+        rgba(185, 145, 61, 0.20) 9px,
+        #D4AF37 12px,
+        #FFF0B5 15px,
+        #D4AF37 18px,
+        rgba(185, 145, 61, 0.20) 21px,
+        transparent 30px
+    );
+
+    background-size: 100% 30px;
+
+    animation: goldenScannerFlow 1s linear infinite;
+
+    pointer-events: none;
+}
+
+/* Opposite movement on right side */
+
+.golden-edge-right::after {
+    animation-direction: reverse;
+}
+
+/* Continuous scanner movement */
+
+@keyframes goldenScannerFlow {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 0 30px;
+    }
+}
+
+/* Tablet responsiveness */
+
+@media (max-width: 1024px) {
+    .golden-edge-line {
+        width: 5px;
+    }
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+    .golden-edge-line {
+        width: 3px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .golden-edge-line::after {
+        animation: none;
+    }
+}

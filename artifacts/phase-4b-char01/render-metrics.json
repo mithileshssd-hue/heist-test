@@ -1,0 +1,15 @@
+﻿{
+    "world_bounds_idle_f28":  {
+                                  "z_min":  0.0,
+                                  "z_max":  1.799,
+                                  "face_z":  1.684
+                              },
+    "portrait_render_s":  4.09,
+    "fullbody_render_s":  1.26,
+    "walk_render_s":  109.44,
+    "idle_render_s":  125.68,
+    "glb_export_s":  34.51,
+    "glb_bytes":  2567744,
+    "blend_bytes":  11403141,
+    "total_s":  278.98
+}

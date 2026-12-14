@@ -1,0 +1,499 @@
+/* Schedule Page — Scoped to .schedule-page */
+.home-main #schedule {
+  scroll-margin-top: 76px;
+}
+
+.home-main #schedule .sched-bg-wrap {
+  position: absolute;
+}
+
+.schedule-page {
+  position: relative;
+  min-height: 100svh;
+  padding: 96px 0 64px;
+  background: #080404;
+  color: #f5f5f5;
+  overflow-x: hidden;
+}
+
+.sched-bg-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sched-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.72;
+}
+
+.sched-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 4, 4, 0.45) 0%,
+    rgba(10, 4, 4, 0.72) 45%,
+    rgba(8, 4, 4, 0.88) 100%
+  );
+}
+
+.sched-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 max(16px, 3vw);
+}
+
+/* Hero */
+.sched-hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.sched-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: rgba(245, 245, 245, 0.82);
+  margin-bottom: 6px;
+}
+
+.sched-title {
+  margin: 0;
+  line-height: 0.9;
+  font-style: italic;
+}
+
+.sched-title-top {
+  display: block;
+  font-size: clamp(2.4rem, 4.8vw, 4.1rem);
+  color: #f5f5f5;
+}
+
+@keyframes schedGoldSweep {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes schedCardShine {
+  0% {
+    transform: translate3d(-130%, 0, 0);
+  }
+  100% {
+    transform: translate3d(260%, 0, 0);
+  }
+}
+
+.sched-title-bottom {
+  display: block;
+  font-size: clamp(2.8rem, 5.4vw, 4.6rem);
+  background: linear-gradient(
+    110deg,
+    #d4af37 0%,
+    #ffcb47 35%,
+    #fff5bd 50%,
+    #ffcb47 65%,
+    #d4af37 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: schedGoldSweep 6s linear infinite;
+}
+
+.sched-sub {
+  margin: 8px 0 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: rgba(245, 245, 245, 0.82);
+}
+
+.sched-date-badge {
+  display: inline-block;
+  padding: 7px 20px;
+  border: 1.5px solid #d4af37;
+  box-shadow: 0 0 14px rgba(255, 203, 71, 0.28);
+  background: rgba(20, 6, 6, 0.85);
+  color: #fff0ad;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+/* Stats Strip */
+.sched-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 auto 28px;
+  border: 1.5px solid #d4af37;
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.22);
+  background: linear-gradient(90deg, rgba(22, 6, 6, 0.92), rgba(45, 8, 8, 0.88), rgba(22, 6, 6, 0.92));
+}
+
+.sched-stat {
+  padding: 14px 16px;
+  text-align: center;
+  border-right: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.sched-stat:last-child {
+  border-right: 0;
+}
+
+.sched-stat strong {
+  display: block;
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  line-height: 1;
+  color: #ffcb47;
+}
+
+.sched-stat span {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #f5f5f5;
+}
+
+/* Body Grid */
+.sched-body-grid {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* Parchment Checklist */
+.sched-checklist-card {
+  position: relative;
+  padding: 24px 20px;
+  background: linear-gradient(165deg, #dfd0b4 0%, #c7b18c 100%);
+  color: #2b1810;
+  border-radius: 3px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+  transform: rotate(-1.5deg);
+}
+
+.sched-pin {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ff4d4d, #990000);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.sched-checklist-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(43, 24, 16, 0.25);
+  padding-bottom: 10px;
+}
+
+.sched-checklist-mask {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sched-checklist-head h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1;
+  color: #7a1111;
+}
+
+.sched-checklist-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sched-checklist-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sched-checkbox {
+  width: 13px;
+  height: 13px;
+  border: 1.5px solid #5a2a1a;
+  flex-shrink: 0;
+}
+
+.sched-stamp {
+  display: inline-block;
+  padding: 3px 10px;
+  border: 2px solid #9e1b1b;
+  color: #9e1b1b;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  transform: rotate(-6deg);
+}
+
+/* Timeline & Mission Cards */
+.sched-timeline-col {
+  position: relative;
+  padding-left: 24px;
+}
+
+.sched-rail {
+  position: absolute;
+  left: 7px;
+  top: 24px;
+  bottom: 24px;
+  width: 2px;
+  background: linear-gradient(180deg, #e50914, #ff2400, #e50914);
+  box-shadow: 0 0 12px rgba(229, 9, 20, 0.75);
+}
+
+.sched-cards {
+  display: grid;
+  gap: 12px;
+}
+
+.sched-card {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 128px 64px minmax(140px, 1fr) minmax(180px, 1.15fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: linear-gradient(165deg, #160606 0%, #080505 58%, #260606 100%);
+  border: 1.5px solid #d4af37;
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.65),
+    0 0 16px rgba(212, 175, 55, 0.22);
+}
+
+.sched-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 34%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 240, 173, 0.08) 50%,
+    transparent 100%
+  );
+  animation: schedCardShine 6.5s linear infinite;
+}
+
+.sched-card:nth-child(2)::before { animation-delay: 0.8s; }
+.sched-card:nth-child(3)::before { animation-delay: 1.6s; }
+.sched-card:nth-child(4)::before { animation-delay: 2.4s; }
+.sched-card:nth-child(5)::before { animation-delay: 3.2s; }
+
+.sched-node {
+  position: absolute;
+  left: -21px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #e50914;
+  box-shadow: 0 0 10px #ff2400;
+}
+
+.sched-time {
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff0ad;
+}
+
+.sched-portrait-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: #140505;
+  display: grid;
+  place-items: center;
+}
+
+.sched-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sched-portrait-fallback {
+  font-size: 12px;
+  font-weight: 800;
+  color: #ffcb47;
+}
+
+.sched-mission-meta {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #ff4d57;
+}
+
+.sched-card-title {
+  margin: 2px 0 0;
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.sched-card-desc strong {
+  display: block;
+  font-size: 13px;
+  color: #ffcb47;
+}
+
+.sched-card-desc span {
+  display: block;
+  font-size: 12px;
+  color: rgba(245, 245, 245, 0.8);
+}
+
+.sched-view-btn {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid #d4af37;
+  background: rgba(16, 4, 4, 0.9);
+  color: #fff0ad;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sched-view-btn:hover,
+.sched-view-btn:focus-visible {
+  background: linear-gradient(135deg, #d4af37, #ffcb47);
+  color: #080404;
+  box-shadow: 0 0 18px rgba(255, 203, 71, 0.48);
+  outline: none;
+}
+
+/* Final Escape Banner */
+.sched-final-banner {
+  position: relative;
+  overflow: hidden;
+  margin-top: 22px;
+  padding: 14px 24px;
+  border: 1.5px solid #d4af37;
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.24);
+  background: linear-gradient(90deg, rgba(45, 8, 8, 0.92), rgba(20, 6, 6, 0.94));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sched-final-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 34%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 240, 173, 0.08) 50%,
+    transparent 100%
+  );
+  animation: schedCardShine 6.5s linear infinite;
+}
+
+.sched-final-title {
+  font-size: 22px;
+  font-style: italic;
+  color: #ffcb47;
+}
+
+.sched-final-time {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.sched-final-desc {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff0ad;
+}
+
+@media (max-width: 1024px) {
+  .sched-body-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sched-checklist-card {
+    order: 2;
+    transform: none;
+  }
+
+  .sched-timeline-col {
+    order: 1;
+  }
+
+  .sched-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sched-stats-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sched-stat:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .sched-card::before,
+  .sched-final-banner::before {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sched-title-bottom,
+  .sched-card::before,
+  .sched-final-banner::before {
+    animation: none;
+  }
+}
